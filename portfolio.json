@@ -1,0 +1,219 @@
+{
+  "profile": {
+    "name": "A. Jagan Karthick",
+    "initials": "JK",
+    "tagline": "B.Tech AI & ML Undergraduate · LLM Systems & Backend Engineering",
+    "summary": "Third-year B.Tech AI & ML undergraduate at SRM Institute of Science and Technology (CGPA 8.88/10) building end-to-end LLM systems—RAG pipelines, SQL agents, backend APIs, and pretraining Transformers from scratch.",
+    "location": "Tiruppur, Tamil Nadu",
+    "email": "jagankarthick2@gmail.com",
+    "phone": "+91 7904088592",
+    "github": "https://github.com/JAGAN-KARTHICK-A",
+    "linkedin": "https://linkedin.com/in/jagankarthick",
+    "avatarUrl": "",
+    "resumeUrl": ""
+  },
+  "stats": [
+    {
+      "id": "cgpa",
+      "label": "CGPA",
+      "value": "8.88 / 10",
+      "detail": "SRM IST · AI & ML"
+    },
+    {
+      "id": "experience",
+      "label": "Experience",
+      "value": "3 Roles",
+      "detail": "2 Internships · 1 Part-time"
+    },
+    {
+      "id": "leetcode",
+      "label": "LeetCode",
+      "value": "300+",
+      "detail": "DSA & Algorithms"
+    },
+    {
+      "id": "pretraining",
+      "label": "Pretraining",
+      "value": "200M",
+      "detail": "Params · 1B Tokens (BF16)"
+    }
+  ],
+  "experiences": [
+    {
+      "id": "corezen-ai-intern",
+      "role": "AI Developer Intern",
+      "organization": "Corezen Infotech Private Limited",
+      "location": "Trichy, Tamil Nadu",
+      "period": "July 2026 – Present",
+      "type": "Internship",
+      "current": true,
+      "bullets": [
+        "Developing production AI workflows and LLM-backed application features.",
+        "Designing retrieval and structured inference pipelines integrated with backend services."
+      ],
+      "certificate": null
+    },
+    {
+      "id": "aquarius-backend",
+      "role": "Back-End Engineer",
+      "organization": "Aquarius AI",
+      "period": "Jan. 2026 – Present",
+      "type": "Part-time",
+      "current": true,
+      "bullets": [
+        "Architecting and maintaining backend APIs, data pipelines, and service integrations.",
+        "Supporting LLM-powered product features with reliable database and authentication workflows."
+      ],
+      "certificate": null
+    },
+    {
+      "id": "infosys-python-intern",
+      "role": "Python Developer Intern",
+      "organization": "Infosys Springboard",
+      "period": "Nov. 2024",
+      "type": "Internship",
+      "current": false,
+      "bullets": [
+        "Built Python modules and backend utilities following structured software engineering practices.",
+        "Collaborated on data processing scripts, validation logic, and clean modular codebases."
+      ],
+      "certificate": null
+    }
+  ],
+  "projects": [
+    {
+      "id": "forge-200m",
+      "name": "FORGE-200M",
+      "date": "Jan. 2025",
+      "stack": ["PyTorch", "Transformers", "CUDA"],
+      "githubUrl": "https://github.com/JAGAN-KARTHICK-A/forge-200m",
+      "summary": "200M-parameter decoder-only Transformer trained from scratch (10 layers, Grouped-Query Attention, 8,192 vocabulary). Pretrained on 1B tokens in BF16 over 30,518 steps on a single 24 GB RTX PRO 4000 Blackwell GPU, achieving 2.1769 validation loss and 9.539 perplexity; currently exploring SFT for tool calling.",
+      "metrics": ["200M params", "1B tokens (BF16)", "2.1769 val loss", "9.539 PPL"]
+    },
+    {
+      "id": "reviewai",
+      "name": "ReviewAI",
+      "stack": ["Python", "FastAPI", "Claude API", "GitHub API"],
+      "githubUrl": "https://github.com/JAGAN-KARTHICK-A/reviewai",
+      "summary": "GitHub App automating pull request reviews with line-level, severity-scored comments and multi-file context analysis. Supports follow-up Q&A on review threads, YAML configuration, JWT authentication, and HMAC-SHA256 webhook verification.",
+      "metrics": ["Line-level reviews", "JWT + HMAC-SHA256", "YAML config"]
+    },
+    {
+      "id": "devbuddy",
+      "name": "DevBuddy",
+      "stack": ["Python", "Claude API", "Tkinter"],
+      "githubUrl": "https://github.com/JAGAN-KARTHICK-A/DevBuddy",
+      "summary": "Coding agent built from first principles without an agent framework, featuring direct file edits, shell execution, persistent context, a pluggable multi-provider LLM layer, terminal and IDE interfaces, and isolated project environments.",
+      "metrics": ["Zero-framework agent", "Multi-provider LLM", "Shell & file tools"]
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "languages",
+      "category": "Languages",
+      "items": ["Python", "JavaScript", "C++", "C"]
+    },
+    {
+      "id": "ai-ml",
+      "category": "AI / ML",
+      "items": [
+        "PyTorch",
+        "Transformers",
+        "LangChain",
+        "Scikit-learn",
+        "NLP",
+        "LLMs",
+        "RAG",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "id": "web-backend",
+      "category": "Web & Backend",
+      "items": [
+        "FastAPI",
+        "Flask",
+        "Node.js",
+        "Express.js",
+        "React",
+        "Streamlit",
+        "Tailwind CSS",
+        "HTML/CSS",
+        "OAuth 2.0"
+      ]
+    },
+    {
+      "id": "databases",
+      "category": "Databases",
+      "items": ["PostgreSQL", "MySQL", "MongoDB", "Firebase", "Vector Databases"]
+    },
+    {
+      "id": "tools",
+      "category": "Tools",
+      "items": ["Git", "GitHub", "Docker", "Linux", "CI/CD", "Postman"]
+    }
+  ],
+  "education": [
+    {
+      "id": "srm-btech",
+      "degree": "B.Tech in Artificial Intelligence & Machine Learning",
+      "institution": "SRM Institute of Science and Technology",
+      "period": "Expected 2028",
+      "grade": "CGPA: 8.88 / 10"
+    },
+    {
+      "id": "vidhyasagar-hsc",
+      "degree": "Senior Secondary (Computer Science)",
+      "institution": "Vidhyasagar International Public School",
+      "period": "2024",
+      "grade": "88.4% · 100/100 in Computer Science"
+    }
+  ],
+  "highlights": [
+    {
+      "id": "amazon-ml-summer-school",
+      "title": "Amazon ML Summer School",
+      "subtitle": "Amazon",
+      "period": "Jul. – Aug. 2026",
+      "detail": "Selected participant covering deep learning, reinforcement learning, generative AI, and causal inference.",
+      "certificate": null
+    },
+    {
+      "id": "coursera-pytorch",
+      "title": "PyTorch for Deep Learning Professional Certificate",
+      "subtitle": "Coursera",
+      "period": "Apr. 2026",
+      "detail": "Completed specialization in PyTorch model architecture, training loops, and deployment.",
+      "certificate": null
+    },
+    {
+      "id": "ibm-edunet",
+      "title": "IBM Skills Build AI & Cloud Internship",
+      "subtitle": "Edunet Foundation",
+      "period": "Jul. – Aug. 2025",
+      "detail": "Applied AI and cloud tooling internship focused on practical model integration.",
+      "certificate": null
+    },
+    {
+      "id": "bindu-oss",
+      "title": "Open-Source Contributor — Bindu AI Agent Framework",
+      "subtitle": "Bindu AI (PR #437)",
+      "detail": "Authored merged contribution (PR #437) to the Bindu AI agent framework.",
+      "certificate": null
+    },
+    {
+      "id": "acm-srm",
+      "title": "Webmaster & Sole Developer — ACM SRM Student Chapter",
+      "subtitle": "ACM SRM",
+      "detail": "Designed, built, and maintained the official chapter website.",
+      "certificate": null
+    },
+    {
+      "id": "leetcode",
+      "title": "300+ LeetCode Problems Solved",
+      "subtitle": "LeetCode",
+      "detail": "Consistent practice in data structures, algorithms, and problem solving.",
+      "certificate": null
+    }
+  ]
+}
