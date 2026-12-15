@@ -77,7 +77,12 @@
         "Built Python modules and backend utilities following structured software engineering practices.",
         "Collaborated on data processing scripts, validation logic, and clean modular codebases."
       ],
-      "certificate": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/Infosys_SpringBoard_Certificate.jpeg"
+      "certificate": {                                                                                                              
+        "title": "Infosys Springboard Completion Certificate",                                                                               
+        "issuer": "Infosys Springboard",                                                                               
+        "date": "Oct 2024 - Dec 2024",                                                                                                      
+        "url": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/Infosys_SpringBoard_Certificate.jpeg"                                                   
+      }
     }
   ],
   "projects": [
@@ -177,8 +182,8 @@
       "period": "Jul. – Aug. 2026",
       "detail": "Selected participant covering deep learning, reinforcement learning, generative AI, and causal inference.",
       "certificate": {                                                                                                              
-        "title": "Internship Completion Certificate",                                                                               
-        "issuer": "Corezen Infotech Private Limited",                                                                               
+        "title": "Amazon ML Summer School (MLSS'2026) Completion Certificate",                                                                               
+        "issuer": "Amazon ML Summer School",                                                                               
         "date": "August 2026",                                                                                                      
         "url": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/0999_Jagan_Karthick.pdf"                                                   
       }
@@ -189,7 +194,12 @@
       "subtitle": "Coursera",
       "period": "Apr. 2026",
       "detail": "Completed specialization in PyTorch model architecture, training loops, and deployment.",
-      "certificate": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/Pytorch_Specialization_Coursera.pdf"
+      "certificate": {                                                                                                              
+        "title": "Pytorch for Deep Learning Professional Certificate Completion",                                                                               
+        "issuer": "Coursera",                                                                               
+        "date": "Apr 2026",                                                                                                      
+        "url": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/Pytorch_Specialization_Coursera.pdf"                                                   
+      }
     },
     {
       "id": "ibm-edunet",
@@ -197,7 +207,12 @@
       "subtitle": "Edunet Foundation",
       "period": "Jul. – Aug. 2025",
       "detail": "Applied AI and cloud tooling internship focused on practical model integration.",
-      "certificate": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/IBM_Internship_certificate.jpeg"
+      "certificate": {                                                                                                              
+        "title": "IBM Skills Build AI & Cloud Internship Certificate Completion",                                                                               
+        "issuer": "Edunet Foundation",                                                                               
+        "date": "Jul 2025 - Augest 2025",                                                                                                      
+        "url": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/IBM_Internship_certificate.jpeg"                                                   
+      }
     },
     {
       "id": "bindu-oss",
