@@ -176,7 +176,12 @@
       "subtitle": "Amazon",
       "period": "Jul. – Aug. 2026",
       "detail": "Selected participant covering deep learning, reinforcement learning, generative AI, and causal inference.",
-      "certificate": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/0999_Jagan_Karthick.pdf"
+      "certificate": {                                                                                                              
+        "title": "Internship Completion Certificate",                                                                               
+        "issuer": "Corezen Infotech Private Limited",                                                                               
+        "date": "August 2026",                                                                                                      
+        "url": "https://github.com/JAGAN-KARTHICK-A/jagan-karthick-a.github.io/blob/ca4156973cec5cb698e7ec32f8305c1c1d078c72/data/certificates/0999_Jagan_Karthick.pdf"                                                   
+      }
     },
     {
       "id": "coursera-pytorch",
